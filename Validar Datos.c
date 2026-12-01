@@ -36,9 +36,10 @@ int main()
 	printf("Número entero ingresado correctamente: %d\n\n", numero);
 	
 	
-	/*	 =============================================
-			2. VALIDACIÓN DE NÚMERO DECIMAL (float)
-		=============================================*/
+	//	 =============================================
+	//		2. VALIDACIÓN DE NÚMERO DECIMAL (float)
+	//	=============================================
+	/*aqui modifique el comentario*/
 	
 	printf("Ingrese un número decimal (ejemplo: 3.14 o -2.5): ");
 	
